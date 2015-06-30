@@ -4,6 +4,7 @@
 
 #### Cheatsheet
 Please note that anything in {} and - is optional. Instead of attr-ui-menuitem-select, you can simply replace it with attruimenuitemselect. Also you can also skip the component name and type it as attr-menuitem.
+
 Trigger | Example | Description
 ------- | ------- | -----------
 evt-{COMPONENT_NAME}-{EVENT_NAME} | evt-search | Autocompelte for events
